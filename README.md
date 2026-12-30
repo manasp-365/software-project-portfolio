@@ -19,5 +19,15 @@ Browser-game capstone featuring reaction-time measurement, number memory, and wo
 
 An exercise timer with activity selection, countdown, visual progress, and an in-session activity list. The original coursework also explored Python and SQLite; the prepared demo is frontend-only.
 
+## Demo screenshots
+
+**Mini Games** — local browser preview; navigation and memory answer phase verified.
+
+![Mini Games reaction-time preview](mini-games-preview.png)
+
+**Exercise Timer** — completed six-second test and session history.
+
+![Exercise timer completed test](exercise-timer-preview.png)
+
 ## About the projects
 These projects originated in CodeWizardsHQ coursework and may include instructor-provided scaffolding. An AI assistant helped prepare sanitized portfolio copies. Source archives are kept private pending confirmation of redistribution permissions. No production deployments or end-to-end verification are claimed.
